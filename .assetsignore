@@ -4,3 +4,28 @@ README.md
 .gitattributes
 .assetsignore
 wrangler.jsonc
+
+# Platzhalter-Phase (11.12.2026): Vollversion liegt im Branch vollversion-ug-20261211.
+# Zum Zurückschalten diesen Commit rückgängig machen.
+automatisierung-workflows.html
+fernwartung-it-hilfe.html
+it-kaufberatung.html
+neugeraete-datenumzug.html
+pc-check.html
+pc-laptop-reparatur.html
+ueber-mich.html
+websites-apps-onlineshops.html
+wlan-netzwerk.html
+check.ps1
+Solux-PC-Check.cmd
+style.css
+language.js
+icon-anfrage.svg
+icon-ansehen.svg
+automatisierung-workflows.webp
+websites-apps-onlineshops.jpg
+solux-bild-*
+solux-foto-*
+solux-demo-*
+solux-marcel-*
+solux-linkvorschau-*
