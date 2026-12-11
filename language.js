@@ -14,6 +14,7 @@
   "Automatisierung & KI-Assistenten": "Automation & AI assistants",
   "Solux IT hilft bei Computer- und Netzwerkproblemen, entwickelt Websites, Apps und Onlineshops und vereinfacht wiederkehrende Aufgaben mit Automatisierung und KI-Assistenten. Persönlich, verständlich und passend zu Ihrem Vorhaben.": "Solux IT helps with computer and network problems, develops websites, apps and online shops, and simplifies recurring tasks with automation and AI assistants. Personal, clear and tailored to your project.",
   "© 2026 Solux IT – IT-Service & digitale Lösungen": "© 2026 Solux IT – IT support & digital solutions",
+  "© 2026 Solux IT UG (haftungsbeschränkt) i. G. · IT-Service & digitale Lösungen": "© 2026 Solux IT UG (haftungsbeschränkt) i. G. (in formation) · IT support & digital solutions",
   "KI-AGENTEN EINFACH ERKLÄRT": "AI AGENTS EXPLAINED SIMPLY",
   "Ein digitaler Helfer.": "A digital assistant.",
   "Für Ihre täglichen Aufgaben.": "For your everyday tasks.",
