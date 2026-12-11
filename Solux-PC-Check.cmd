@@ -14,7 +14,7 @@ exit /b
 #<SOLUX-PS>
 <#
   Solux PC-Check (Skript-Variante)
-  Solux IT - Marcel Bux - Thalhauser Weg 6 - 51674 Wiehl - info@solux-it.de
+  Solux IT UG (haftungsbeschraenkt) i. G. - GF Wladislav Sedletzki - Thalhauser Weg 6 - 51674 Wiehl - info@solux-it.de
 
   Läuft ohne Installation mit Windows PowerShell 5.1. Das Skript liest nur und ändert nichts.
   Es ist bewusst für den eingeschränkten Sprachmodus (Constrained Language Mode) geschrieben:
@@ -52,7 +52,7 @@ param(
 )
 
 $ErrorActionPreference = 'Continue'
-$ScriptVersion = '1.1.5'
+$ScriptVersion = '1.1.6'
 $SchemaVersion = 1
 
 # Einstellungen für Verteilung und Rücklauf. Leer = Funktion aus.
@@ -68,8 +68,8 @@ $ThermalSamples = 6
 $PingCount = 10
 
 $Solux = [ordered]@{
-    name    = 'Solux IT'
-    people  = 'Marcel Bux'
+    name    = 'Solux IT UG (haftungsbeschränkt) i. G.'
+    people  = 'Geschäftsführer: Wladislav Sedletzki'
     street  = 'Thalhauser Weg 6'
     city    = '51674 Wiehl'
     mail    = 'info@solux-it.de'
